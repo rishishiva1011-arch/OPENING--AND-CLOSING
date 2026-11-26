@@ -73,15 +73,17 @@ plt.axis('off')
 
 ### Display the input Image
 
-
+<img width="1620" height="1326" alt="image" src="https://github.com/user-attachments/assets/15e81213-e166-4e67-b705-626397a21098" />
 
 
 ### Display the result of Opening
 
+<img width="1638" height="1320" alt="image" src="https://github.com/user-attachments/assets/1d423570-e36c-481f-ae49-4b0014479253" />
 
 
 ### Display the result of Closing
 
+<img width="1641" height="1308" alt="image" src="https://github.com/user-attachments/assets/e3a85417-8799-42ed-a693-cf67824f74e6" />
 
 
 ## Result
